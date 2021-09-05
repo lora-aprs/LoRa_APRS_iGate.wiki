@@ -1,6 +1,4 @@
-## Configuration
-
-### Callsign
+## Callsign
 
 Set the field `callsign` to your official callsign.
 
@@ -9,12 +7,12 @@ Set the field `callsign` to your official callsign.
 "callsign": "OE0ABC-10",
 ```
 
-### Wifi
+## Wifi
 
 Set one, more or no Wifi access point with the `wifi` array.
 If you want to use no Wifi access point just delete the wifi array.
 
-#### one AP
+### one AP
 
 *example:*
 ```
@@ -28,7 +26,7 @@ If you want to use no Wifi access point just delete the wifi array.
 },
 ```
 
-#### multiple APs
+### multiple APs
 
 *example:*
 ```
@@ -46,7 +44,7 @@ If you want to use no Wifi access point just delete the wifi array.
 },
 ```
 
-### general network stuff
+## general network stuff
 
 You can use the `network` section to define a static IP with subnet, gateway and DNS settings.
 The default is to use the IP from a DHCP server via the `DHCP` field set to true.
@@ -63,7 +61,7 @@ The default is to use the IP from a DHCP server via the `DHCP` field set to true
 },
 ```
 
-### beacon settings
+## beacon settings
 
 The `message` field in the `beacon` section is to set the message which should be beaconed via APRS-IS and/or HF. **Keep in mind:** on HF it is better to use very short messages!
 
@@ -83,7 +81,7 @@ The `timeout` field is used to set when the next message should be beaconed on A
 },
 ```
 
-### APRS-IS
+## APRS-IS
 
 The `aprs_is` section is used to set the APRS-IS settings. If the APRS-IS connection is build up, the beacon message is always published from the `beacon` section.
 
@@ -108,7 +106,7 @@ With the `port` field you can set the port on the APRS-IS server. The default is
 },
 ```
 
-### Digipeater
+## Digipeater
 
 In the `digi`section is used to setup a digipeater.
 
@@ -126,7 +124,7 @@ If you want to send out your beacon position with message, set the `beacon` fiel
 },
 ```
 
-### LoRa
+## LoRa
 
 In the `lora` section you can change various parameter for the LoRa modem. Just change this settings of you know what you are doing.
 
@@ -142,7 +140,7 @@ In the `lora` section you can change various parameter for the LoRa modem. Just 
 },
 ```
 
-### Display
+## Display
 
 The `display` section is used to control the behavior of the OLED display.
 
@@ -165,7 +163,7 @@ If your display is upside down, try to change the field `turn180` to `false`.
 },
 ```
 
-### FTP server
+## FTP server
 
 The iGate has an build in FTP server which you can use to update the configuration.
 
@@ -203,7 +201,7 @@ The `user` array can be used to define one or more users which can access the FT
 },
 ```
 
-### NTP server
+## NTP server
 
 With the field `ntp_server` it is possible to set an ntp server to fetch the current time.
 
