@@ -13,7 +13,7 @@ Problem von Anfang an zu vermeiden.
 Empfehlenswert für ein mobiles Igate ist die Konfiguration mehrere Accesspoints 
 (Internetzugänge) wie z. B der WLAN-Hotspot vom Smartphone, mobiler Router usw., damit 
 man nicht je nach AP die Config neu editieren und aufs TTGO T-Beam laden muss
-## Schritt 1:
+## Allow multiple AP's
 Mehrere APs einrichten
 Siehe in DATA > is-cfg.json und füge wie im Bild mehrere APs in den Code ein. 
 WICHTIG! Achte auf jedes Komma und Klammer und sonstige Zeichen und Abstände.
@@ -21,7 +21,7 @@ WICHTIG! Achte auf jedes Komma und Klammer und sonstige Zeichen und Abstände.
 ![image](https://user-images.githubusercontent.com/3480859/186692317-188dcb57-329f-45dc-81bf-055af487c457.png)
 Photo Courtesy Manuel Lausmann, DO3MLA
 
-## Schritt 2:
+## Set the lat-lon source to come from the GPS
 DATA > is-cfg.json GPS auf true setzen
 
 ![image](https://user-images.githubusercontent.com/3480859/186692529-3382783a-ed47-4fd7-a3b2-d2b95b038d6d.png)
