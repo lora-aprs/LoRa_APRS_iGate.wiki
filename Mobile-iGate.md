@@ -3,6 +3,7 @@ Photo Courtesy Manuel Lausmann, DO3MLA
 
 Mobiles LoRa APRS Igate by Manuel Lausmann DO3MLA
 ©Manuel Lausmann [YouTube Channel (German)](https://www.youtube.com/c/ManuelLausmann-Funkempfang) [Website](https://www.qsl.net/do3mla/)
+
 Translated into English by Konrad Roeder WA4OSH
 
 # Hardware / Software needed
