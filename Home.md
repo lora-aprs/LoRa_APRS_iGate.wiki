@@ -1,5 +1,5 @@
 # About
-The functions of a LoRa-APRS iGate. See
+The functions of a LoRa-APRS iGate. See [About](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/About)
 
 # Hardware
 What boards are compatible with the LoRa APRS iGate firmware? See [Hardware](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Hardware)
