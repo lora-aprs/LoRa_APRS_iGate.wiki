@@ -34,7 +34,8 @@ Photo Courtesy Manuel Lausmann, DO3MLA
 That's it, that's all there is to do. The first run of the TTGO it can take up to 10min until the GPS has obtained a fix.
 **Important!** Go outside to get good GPS reception.  The red LED next to the UBlox GPS chip should be blinking.  When all this is done, the current GPS position will be used to report the iGate location for every beacon transmission sent to the APRS server.
 
-**Important!** The lat-lon position can appear to jump around a bit while jumping or hiking as well as during a standstill.  See the figure below.
+**Important!** The lat-lon position can appear to jump around a bit while jumping or hiking as well as during a standstill.  See the figure below:
 
 ![image](https://user-images.githubusercontent.com/3480859/186692739-e193a761-81ae-4c6e-9344-a30b3093ab09.png)
+
 Photo Courtesy Manuel Lausmann, DO3MLA
