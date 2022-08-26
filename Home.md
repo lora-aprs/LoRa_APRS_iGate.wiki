@@ -2,7 +2,7 @@
 The functions of a LoRa-APRS iGate. See
 
 # Hardware
-What boards are compatible with the LoRa APRS iGate firmware? See
+What boards are compatible with the LoRa APRS iGate firmware? See [Hardware](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Hardware)
 
 # Antennas
 A good antenna will help pick up LoRa APRS trackers from a long distance.  What antennas will work best for a LoRa APRS iGate? See
