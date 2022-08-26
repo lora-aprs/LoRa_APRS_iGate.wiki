@@ -4,8 +4,10 @@ Photo Courtesy Manuel Lausmann, DO3MLA
 By Manuel Lausmann DO3MLA
 ©Manuel Lausmann YouTube Channel Website
 Mobiles LoRa APRS Igate
-(Firmware von Peter Buchegger OE5BPA)
-(Hardware: TTGO T-Beam V1 oder V1,1)
+
+# Hardware / Software needed
+(iGate Firmware von Peter Buchegger OE5BPA)
+(Hardware: TTGO T-Beam V1 or V1,1)
 
 # Why a mobile LoRa APRS iGate?
 A mobile LoRa APRS iGate can provide iGate functionality anywhere there's a WiFi connection.  For example, take your iGate on your next SOTA hill climb, vacation, camping etc. with multiple stops.
@@ -13,8 +15,6 @@ A mobile LoRa APRS iGate can provide iGate functionality anywhere there's a WiFi
 Installation of the firmware according to the instructions in video format or as PDF.
 Recommendation: Before starting the installation, perform a GPS RESET on the TTGO T-Beam in order to 
 Avoid problem from the beginning.
-
-
 
 ## Allow multiple AP's
 It's recommended that a mobile LoRa APRS iGate is configure for several Wifi access points such as the Wi-Fi hotspot from the smartphone, mobile router, etc., so that you can avoid editing the configuration over and over again.  You can pre-load up to three SSID and password combinations onto the TTGO T-Beam
@@ -35,7 +35,7 @@ That's it, that's all there is to do. The first run of the TTGO it can take up t
 Important! Go outside to get GPS reception.  When all this is done, the current GPS position should be used for each beacon transmission with 
 are sent to the APRS server.
 
-Important! The lat-lon position can appear to jump around a bit while jumping or hiking as well as at a standstill.  See the figure below.
+Important! The lat-lon position can appear to jump around a bit while jumping or hiking as well as during a standstill.  See the figure below.
 
 ![image](https://user-images.githubusercontent.com/3480859/186692739-e193a761-81ae-4c6e-9344-a30b3093ab09.png)
 Photo Courtesy Manuel Lausmann, DO3MLA
