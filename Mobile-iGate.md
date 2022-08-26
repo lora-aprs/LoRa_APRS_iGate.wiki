@@ -6,35 +6,36 @@ By Manuel Lausmann DO3MLA
 Mobiles LoRa APRS Igate
 (Firmware von Peter Buchegger OE5BPA)
 (Hardware: TTGO T-Beam V1 oder V1,1)
-Warum ein mobiles Igate: SOTA Igate, Urlaub, Camping usw. mit mehrfachen Standortwechseln.
-Installation der Firmware nach Anleitung in Videoformat oder als PDF.
-Empfehlung: Vor Beginn der Installation ein GPS RESET am TTGO T-Beam durchführen, um 
-Problem von Anfang an zu vermeiden.
-Empfehlenswert für ein mobiles Igate ist die Konfiguration mehrere Accesspoints 
-(Internetzugänge) wie z. B der WLAN-Hotspot vom Smartphone, mobiler Router usw., damit 
-man nicht je nach AP die Config neu editieren und aufs TTGO T-Beam laden muss
+
+# Why a mobile LoRa APRS iGate?
+A mobile LoRa APRS iGate can provide iGate functionality anywhere there's a WiFi connection.  For example, take your iGate on your next SOTA hill climb, vacation, camping etc. with multiple stops.
+
+Installation of the firmware according to the instructions in video format or as PDF.
+Recommendation: Before starting the installation, perform a GPS RESET on the TTGO T-Beam in order to 
+Avoid problem from the beginning.
+
+
+
 ## Allow multiple AP's
-Mehrere APs einrichten
-Siehe in DATA > is-cfg.json und füge wie im Bild mehrere APs in den Code ein. 
-WICHTIG! Achte auf jedes Komma und Klammer und sonstige Zeichen und Abstände.
+It's recommended that a mobile LoRa APRS iGate is configure for several Wifi access points such as the Wi-Fi hotspot from the smartphone, mobile router, etc., so that you can avoid editing the configuration over and over again.  You can pre-load up to three SSID and password combinations onto the TTGO T-Beam
+
+Edit DATA > is-cfg.json and insert the SSID and password combinations for multiple APs into the code as shown in the figure below. 
+IMPORTANT! Pay attention to each comma and parenthesis and other characters and spacing.
 
 ![image](https://user-images.githubusercontent.com/3480859/186692317-188dcb57-329f-45dc-81bf-055af487c457.png)
 Photo Courtesy Manuel Lausmann, DO3MLA
 
 ## Set the lat-lon source to come from the GPS
-DATA > is-cfg.json GPS auf true setzen
+Edit DATA > is-cfg.json and set "use_gps" to true.  See the figure below.
 
 ![image](https://user-images.githubusercontent.com/3480859/186692529-3382783a-ed47-4fd7-a3b2-d2b95b038d6d.png)
 Photo Courtesy Manuel Lausmann, DO3MLA
 
-Das wars schon, mehr ist nicht zu machen. Bei einem erst Start des TTGO kann es bis zu 10min 
-dauern bis das GPS FIX hat. Wichtig! Ins freie gehen um GPS Empfang zu bekommen.
-Wenn dies alles erledigt ist sollte die aktuelle GPS Position bei jeder Beacon Übertragung mit 
-gesendet werden zum APRS Server.
-Wichtig!
-Die Position kann etwas 
-springen bzw. wandern auch 
-Im Stillstand.
+That's it, that's all there is to do. The first run of the TTGO it can take up to 10min until the GPS has obtained a fix.
+Important! Go outside to get GPS reception.  When all this is done, the current GPS position should be used for each beacon transmission with 
+are sent to the APRS server.
+
+Important! The lat-lon position can appear to jump around a bit while jumping or hiking as well as at a standstill.  See the figure below.
 
 ![image](https://user-images.githubusercontent.com/3480859/186692739-e193a761-81ae-4c6e-9344-a30b3093ab09.png)
 Photo Courtesy Manuel Lausmann, DO3MLA
