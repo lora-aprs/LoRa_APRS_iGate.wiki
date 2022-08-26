@@ -1,15 +1,15 @@
-#Startseite
+# Startseite
 
-#Über
+# Über
 
-#Hardware
+# Hardware
 
-#Antennen
+# Antennen
 
-#Erste Schritte
+# Erste Schritte
 
-#Mobiles iGate
+# Mobiles iGate
 
-#Referenzen
+# Referenzen
 
-#Beitragende
+# Beitragende
