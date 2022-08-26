@@ -19,23 +19,22 @@ Avoid problem from the beginning.
 ## Allow multiple AP's
 It's recommended that a mobile LoRa APRS iGate is configure for several Wifi access points such as the Wi-Fi hotspot from the smartphone, mobile router, etc., so that you can avoid editing the configuration over and over again.  You can pre-load up to three SSID and password combinations onto the TTGO T-Beam
 
-Edit DATA > is-cfg.json and insert the SSID and password combinations for multiple APs into the code as shown in the figure below. 
-IMPORTANT! Pay attention to each comma and parenthesis and other characters and spacing.
+Edit DATA > is-cfg.json and insert the SSID and password combinations for multiple APs into the code as shown in the figure below: 
+**Important!** When editing the JSON file, pay attention to each comma, bracket, curly bracket and other characters as well as the spacing.
 
 ![image](https://user-images.githubusercontent.com/3480859/186692317-188dcb57-329f-45dc-81bf-055af487c457.png)
 Photo Courtesy Manuel Lausmann, DO3MLA
 
 ## Set the lat-lon source to come from the GPS
-Edit DATA > is-cfg.json and set "use_gps" to true.  See the figure below.
+Edit DATA > is-cfg.json and set "use_gps" to true.  See the figure below:
 
 ![image](https://user-images.githubusercontent.com/3480859/186692529-3382783a-ed47-4fd7-a3b2-d2b95b038d6d.png)
 Photo Courtesy Manuel Lausmann, DO3MLA
 
 That's it, that's all there is to do. The first run of the TTGO it can take up to 10min until the GPS has obtained a fix.
-Important! Go outside to get GPS reception.  When all this is done, the current GPS position should be used for each beacon transmission with 
-are sent to the APRS server.
+**Important!** Go outside to get good GPS reception.  The red LED next to the UBlox GPS chip should be blinking.  When all this is done, the current GPS position will be used to report the iGate location for every beacon transmission sent to the APRS server.
 
-Important! The lat-lon position can appear to jump around a bit while jumping or hiking as well as during a standstill.  See the figure below.
+**Important!** The lat-lon position can appear to jump around a bit while jumping or hiking as well as during a standstill.  See the figure below.
 
 ![image](https://user-images.githubusercontent.com/3480859/186692739-e193a761-81ae-4c6e-9344-a30b3093ab09.png)
 Photo Courtesy Manuel Lausmann, DO3MLA
