@@ -1,4 +1,4 @@
-Currently there are three boards that will work with the LoRa_APRS_iGate firmware.
+Currently there are four boards that will work with the LoRa_APRS_iGate firmware.
 
 * TTGO LORA32 433MHz ESP32 LoRa V2.0 - Stationary iGate
 * TTGO LORA32 433MHz ESP32 LoRa V2.1 - Stationary iGate
