@@ -11,7 +11,7 @@ Welche Boards sind mit der LoRa APRS iGate Firmware kompatibel? Siehe [Hardware]
 Eine gute Antenne hilft bei der Aufnahme von LoRa APRS-Trackern aus großer Entfernung. Welche Antennen eignen sich am besten für ein LoRa APRS iGate? Siehe
 
 # Erste Schritte
-Sobald Sie ein Board und eine gute Antenne haben, was Müssen Sie tun um Ihr Board zu flashen? Siehe
+Sobald Sie ein Board und eine gute Antenne haben, was Müssen Sie tun um Ihr Board zu flashen? Siehe [Konfiguation](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Configuration-de-DE)
 
 # Mobiles iGate
 Wie wäre es mit einem tragbaren iGate für den SOTA-Standort, Campingplatz, Urlaub oder einen anderen temporären Standort, von dem aus Sie arbeiten möchten? Siehe [mobiles iGate](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Mobile-iGate-de-DE)
