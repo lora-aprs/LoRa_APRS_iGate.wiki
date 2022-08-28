@@ -4,6 +4,7 @@
 # Über
 
 # Hardware
+Welche Boards sind mit der LoRa APRS iGate Firmware kompatibel? Siehe [Hardware](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Hardware-de-DE)
 
 # Antennen
 
