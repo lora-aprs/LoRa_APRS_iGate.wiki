@@ -1,7 +1,7 @@
 ![es](https://user-images.githubusercontent.com/3480859/187060871-24638820-069d-4f15-a1cd-656557275bf5.png)
 
 # Acerca de
-The functions of a LoRa-APRS iGate. See 
+Las funciones de un LoRa-APRS iGate. Ver
 
 # Hardware
 ¿Qué placas son compatibles con el firmware LoRa APRS iGate? Ver
