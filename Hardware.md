@@ -1,9 +1,16 @@
-Currently there are four boards that will work with the LoRa_APRS_iGate firmware.
+These boards are known to work with the LoRa_APRS_iGate firmware.
 
-* TTGO LORA32 433MHz ESP32 LoRa V2.0 - Stationary iGate
-* TTGO LORA32 433MHz ESP32 LoRa V2.1 - Stationary iGate
-* TTGO T-Beam 433MHz ESP32 LoRa V1.0 - Mobile iGate
-* TTGO T-Beam 433MHz ESP32 LoRa V1.1 - Mobile iGate
+These boards can be used for Stationary iGates:
+* Heltec WiFi LoRa 32 V1 (433MHz SX1278)
+* Heltec WiFi LoRa 32 V2 (433MHz SX1278)
+* TTGO LORA32 433MHz ESP32 LoRa V1.0
+* TTGO LORA32 433MHz ESP32 LoRa V2.0
+* TTGO LORA32 433MHz ESP32 LoRa V2.1
+
+The following boards have a GPS and can be used for both Stationary and Mobile iGates:
+* TTGO T-Beam 433MHz ESP32 LoRa V0.7
+* TTGO T-Beam 433MHz ESP32 LoRa V1.0
+* TTGO T-Beam 433MHz ESP32 LoRa V1.1
 
 # TTGO LORA32 433MHz ESP32 LoRa V2.0
 ![image](https://user-images.githubusercontent.com/3480859/186813531-a9ae4a0a-ce67-497e-a46b-64683bfece70.png)
