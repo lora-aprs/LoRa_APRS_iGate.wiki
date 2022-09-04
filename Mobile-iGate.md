@@ -43,3 +43,7 @@ The first run of the TTGO it can take up to 10min until the GPS has obtained a f
 ![image](https://user-images.githubusercontent.com/3480859/186692739-e193a761-81ae-4c6e-9344-a30b3093ab09.png)
 
 Photo Courtesy Manuel Lausmann, DO3MLA
+
+The mobile iGate location does not track as quickly as a tracker, but it's fully able to update its location using the GPS.
+![image](https://user-images.githubusercontent.com/3480859/188323583-7039a94e-ad22-45cf-a1c6-881490d2d53b.png)
+
