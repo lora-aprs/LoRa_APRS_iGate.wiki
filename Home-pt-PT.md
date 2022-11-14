@@ -13,7 +13,7 @@ Uma boa antena ajudará a apanhar os localizadores LoRa APRS de longa distância
 Uma vez que tenhas uma board e uma boa antena, o que preciso para flashar a minha board? Ver em [Começando](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Começando-pt-PT)
 
 # iGate móvel
-Que tal um iGate portátil para aquela localização SOTA, parque de campismo, férias ou outro local temporário a partir do qual você quer operar? Ver [iGate móvel](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/iGate_móvel-pt-PT)
+Que tal um iGate portátil para aquela localização SOTA, parque de campismo, férias ou outro local temporário a partir do qual você quer operar? Ver em [iGate móvel](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/iGate_móvel-pt-PT)
 
 # Referências
 Precisas de artigos ou vídeos como introdução ao LoRa APRS iGates? Aqui estão os melhores. Ver em [Referências](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Referências-pt-PT)
