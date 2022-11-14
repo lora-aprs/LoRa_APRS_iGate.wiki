@@ -6,4 +6,4 @@ Aqui estão alguns exemplos de antenas adequadas para um LoRa APRS iGate
 ![Discone](https://user-images.githubusercontent.com/3480859/188282074-914295ad-297e-4dd7-8f42-ec727c331060.jpg)
 
 ## Antena Collinear
-![image](https://user-images.githubusercontent.com/3480859/188282139-09333b1c-252c-47f8-b128-02118d72804f.png)](http://lora-aprsdirect.sarimesh.net/?center=38.8397,-6.3721&zoom=5)
+![image](https://user-images.githubusercontent.com/3480859/188282139-09333b1c-252c-47f8-b128-02118d72804f.png)]
