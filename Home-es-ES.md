@@ -20,3 +20,5 @@ Una vez que tenga una placa y una buena antena, ¿qué necesita para flashear su
 
 # Colaboradores
 Hay muchas personas que contribuyeron a este proyecto en muchas formas diferentes. Nuestro grupo de Telegram es bastante activo. Si tiene Telegram en su teléfono o PC, nos gustaría invitarlo a unirse a nuestro grupo de chat en [LoRa-APRS sur Telegram](https://t.me/Lora_APRS) - Alemán e inglés
+
+![qrcode](https://user-images.githubusercontent.com/3480859/201747228-8df8cb1a-1c9d-42b5-8b0e-0cdc0dc64f08.png)
