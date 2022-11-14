@@ -10,7 +10,7 @@ Que hardware é compatível com o firmware rastreador LoRa APRS? Ver. [Hardware]
 Uma boa antena ajudará a apanhar os localizadores LoRa APRS de longa distância. Que antenas funcionarão melhor para um LoRa APRS iGate? Ver [Antenas](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Antenas-pt-PT)
 
 # Começando
-Uma vez que tenhas uma prancha e uma boa antena, o que preciso para mostrar a minha prancha? Ver [Começando](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Começando-pt-PT)
+Uma vez que tenhas uma board e uma boa antena, o que preciso para flashar a minha board? Ver [Começando](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Começando-pt-PT)
 
 # iGate móvel
 Que tal um iGate portátil para aquela localização SOTA, parque de campismo, férias ou outro local temporário a partir do qual você quer operar? Ver [iGate móvel](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/iGate_móvel-pt-PT)
