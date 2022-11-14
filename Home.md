@@ -20,5 +20,5 @@ Need a couple of articles or videos as an introduction to LoRa APRS iGates? Here
 
 # Contributors
 There are many people that contributed to this project in many different forms. Our Telegram group is quite active. If have Telegram on your phone or PC, we would like to invite you to join our chat group on [LoRa-APRS on Telegram](https://t.me/Lora_APRS) 
-(https://user-images.githubusercontent.com/3480859/201744386-d9663c2d-2275-444b-ba8d-a5acc10d11bf.png)
+![qrcode](https://user-images.githubusercontent.com/3480859/201744386-d9663c2d-2275-444b-ba8d-a5acc10d11bf.png)
 
