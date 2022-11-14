@@ -11,16 +11,16 @@ iGate móvel por Manuel Lausmann DO3MLA
 # Why a mobile LoRa APRS iGate?
 Um LoRa APRS iGate móvel pode fornecer funcionalidade iGate em qualquer lugar que haja uma ligação Wi-Fi.  Por exemplo, tome o seu iGate na sua próxima subida da colina SOTA, férias, acampamento, etc. com várias paragens. 
 
-# Configuration
-Install the iGate [firmware](https://github.com/lora-aprs/LoRa_APRS_iGate) on the TTGO T-Beam, following the instructions from a [video](https://www.youtube.com/watch?v=-KdFQEaNC1k&t=670s) or a [PDF](http://mala-one.de/Lora-APRS/).  Then before flashing, make the recommended changes below.
-Recommendation: Before starting the installation, perform a [GPS Reset](https://github.com/lora-aprs/TTGO-T-Beam_GPS-reset) on the TTGO T-Beam in order to prevent problems.
+# Configuração
+Instal o [firmware](https://github.com/lora-aprs/LoRa_APRS_iGate) Igate no TTGO T-Beam, siga as intruções neste [video](https://www.youtube.com/watch?v=-KdFQEaNC1k&t=670s) ou por [PDF](http://mala-one.de/Lora-APRS/).  Então, antes de flashar, faça as alterações recomendadas abaixo.
+Recomendação: Antes de iniciar a instalação, execute um [GPS Reset](https://github.com/lora-aprs/TTGO-T-Beam_GPS-reset) no TTGO T-Beam para evitar problemas.
 
-## Allow multiple AP's
-It's recommended that a mobile LoRa APRS iGate is configure for several Wifi access points such as the Wi-Fi hotspot from the smartphone, mobile router, etc., so that you can avoid editing the configuration over and over again.  You can pre-load up to three SSID and password combinations onto the TTGO T-Beam.
+## Permitir vários Pontos de Acesso (APs)
+Recomenda-se que um LoRa APRS iGate móvel seja configurado com vários pontos de acesso Wi-Fi, como por exemplo ponto de acesso Wi-Fi do smartphone, roteador móvel, roteador de casa, etc., para evitar a edição repetida da configuração por causa dos pontos de acesso, você pode pré-carregar até três combinações de SSID e senha no TTGO T-Beam.
 
-Edit DATA > is-cfg.json and insert the SSID and password combinations for multiple APs into the code as shown in the figure below:
+Editar DADOS (DATA) > is-cfg.json e insira as combinações de SSID e senha para vários APs no código conforme mostrado na figura abaixo:
  
-**Important!** When editing the JSON file, pay attention to each comma, bracket, curly bracket and other characters as well as the spacing.
+**Importante!** Ao editar o arquivo JSON, preste atenção a cada vírgula, parênteses e outros caracteres, bem como ao espaçamento.
 
 ![image](https://user-images.githubusercontent.com/3480859/186692317-188dcb57-329f-45dc-81bf-055af487c457.png)
 Photo Courtesy Manuel Lausmann, DO3MLA
@@ -29,7 +29,7 @@ Photo Courtesy Manuel Lausmann, DO3MLA
 Edit DATA > is-cfg.json and set "use_gps" to true.  See the figure below:
 
 ![image](https://user-images.githubusercontent.com/3480859/186692529-3382783a-ed47-4fd7-a3b2-d2b95b038d6d.png)
-Photo Courtesy Manuel Lausmann, DO3MLA
+Foto de cortesia por Manuel Lausmann, DO3MLA
 
 # É tudo o que há para fazer. 
 A primeira execução do TTGO pode demorar até 10min até que o GPS obtenha uma correção. 
