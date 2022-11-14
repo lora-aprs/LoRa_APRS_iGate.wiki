@@ -1,25 +1,22 @@
 ![pt](https://user-images.githubusercontent.com/3480859/201679018-f4f0c4b5-167d-4878-b7ca-c2ddf04f43d0.PNG)
 
 # Sobre
-[Sobre](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Sobre-pt-PT)
+Como funciona a LoRa APRS? As funções de um LoRa-APRS Tracker e iGate. Ver [Sobre](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Sobre-pt-PT)
 
 # Hardware
 Que hardware é compatível com o firmware rastreador LoRa APRS? Ver. [Hardware](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Hardware-pt-PT)
 
-# Exibe
-[Exhibe](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Exhibe-pt-PT)
-
 # Antenas
-[Antenas](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Antenas-pt-PT)
+Uma boa antena ajudará a apanhar os localizadores LoRa APRS de longa distância. Que antenas funcionarão melhor para um LoRa APRS iGate? Ver [Antenas](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Antenas-pt-PT)
 
 # Começando
-[Começando](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Começando-pt-PT)
+Uma vez que tenhas uma prancha e uma boa antena, o que preciso para mostrar a minha prancha? Ver [Começando](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Começando-pt-PT)
 
 # iGate móvel
-[iGate móvel](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/iGate_móvel-pt-PT)
+Que tal um iGate portátil para aquela localização SOTA, parque de campismo, férias ou outro local temporário a partir do qual você quer operar? Ver [iGate móvel](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/iGate_móvel-pt-PT)
 
 # Referências
-[Referências](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Referências-pt-PT)
+Precisa de um par de artigos ou vídeos como introdução ao LoRa APRS iGates? Aqui estão os melhores. Ver [Referências](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Referências-pt-PT)
 
 # Contribuintes
 Há muitas pessoas que contribuíram para este projeto de várias formas diferentes. O nosso grupo Telegram é bastante ativo. Se tiver telegrama no seu telefone ou PC, gostaríamos de convidá-lo a se juntar ao nosso grupo de chat em [LoRa-APRS no Telegram](https://t.me/Lora_APRS) - Alemão ou Inglês
