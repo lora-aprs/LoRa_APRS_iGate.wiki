@@ -3,7 +3,7 @@
 # Sobre
 
 # Hardware
-Que hardware é compatível com o firmware rastreador LoRa APRS? Ver. [Hardware](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Hardware-br-BR)
+Que hardware é compatível com o firmware rastreador LoRa APRS? Ver. [Hardware](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Hardware-pt-PT)
 
 # Exibe
 
