@@ -22,4 +22,4 @@ Que hardware é compatível com o firmware rastreador LoRa APRS? Ver. [Hardware]
 [Referências](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Referências-pt-PT)
 
 # Contribuintes
-[Contribuintes](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Contribuintes-pt-PT)
+Há muitas pessoas que contribuíram para este projeto de várias formas diferentes. O nosso grupo Telegram é bastante ativo. Se tiver telegrama no seu telefone ou PC, gostaríamos de convidá-lo a se juntar ao nosso grupo de chat em [LoRa-APRS no Telegram](https://t.me/Lora_APRS) - Alemão ou Inglês
