@@ -19,4 +19,4 @@ Una vez que tenga una placa y una buena antena, ¿qué necesita para flashear su
 ¿Necesita un par de artículos o videos como introducción a LoRa APRS iGates? Aquí están los mejores. Ver [Referencias](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Referencias-es-ES)
 
 # Colaboradores
-Hay muchas personas que contribuyeron a este proyecto en muchas formas diferentes. Nuestro grupo de Telegram es bastante activo. Si tiene Telegram en su teléfono o PC, nos gustaría invitarlo a unirse a nuestro grupo de chat en [LoRa-APRS sur Telegram](https://t.me/Lora_APRS)
+Hay muchas personas que contribuyeron a este proyecto en muchas formas diferentes. Nuestro grupo de Telegram es bastante activo. Si tiene Telegram en su teléfono o PC, nos gustaría invitarlo a unirse a nuestro grupo de chat en [LoRa-APRS sur Telegram](https://t.me/Lora_APRS) - Alemán e inglés
