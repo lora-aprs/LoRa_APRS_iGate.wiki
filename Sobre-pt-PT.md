@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/3480859/184912848-8d4d0a3b-2a65-46e1-8509-cf68bb9df181.png)
 
-Por que utilizar APRS usandoa tecnologia LoRa?
+Por que utilizar APRS usando a tecnologia LoRa?
 Em resumo, porque podemos. A experimentação é a razão principal justificada pelo Rádio Amador. Como rádio amadores, dentro dos limites de nossos regulamentos internacionais, nacionais e às vezes locais, podemos melhorar a tecnologia. APRS funciona bem. Mas pode ser drasticamente melhorada. LoRa APRS representa o próximo passo na evolução do APRS.
 
 O rádio amador também é uma solução quase ideal para o problema de backup de comunicações de emergência. Dependendo do tipo de equipamento que você escolher, o rádio amador pode ser portátil, pode fornecer comunicação de curto e longo alcance e pode continuar a funcionar mesmo quando a infraestrutura local ficar inativa. O LoRa APRS pode fornecer a localização, informações meteorológicas e mensagens de texto a uma distância maior do que o APRS convencional.
