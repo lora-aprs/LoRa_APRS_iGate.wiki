@@ -19,4 +19,4 @@ Que tal um iGate portátil para aquela localização SOTA, parque de campismo, f
 Precisa de um par de artigos ou vídeos como introdução ao LoRa APRS iGates? Aqui estão os melhores. Ver [Referências](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Referências-pt-PT)
 
 # Contribuintes
-Há muitas pessoas que contribuíram para este projeto de várias formas diferentes. O nosso grupo Telegram é bastante ativo. Se tiver telegrama no seu telefone ou PC, gostaríamos de convidá-lo a se juntar ao nosso grupo de chat em [LoRa-APRS no Telegram](https://t.me/Lora_APRS) - Alemão ou Inglês
+Há muitas pessoas que contribuíram para este projeto de várias formas diferentes. O nosso grupo Telegram é bastante ativo. Se tiver telegrama no seu telefone ou PC, gostaríamos de convidá-lo a se juntar ao nosso grupo de chat em [LoRa-APRS no Telegram](https://t.me/Lora_APRS) - Línguas faladas no CHAT: Alemão ou Inglês (preferencialmente) 
