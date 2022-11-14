@@ -16,7 +16,7 @@ Once you have a board and a good antenna, what do I need to flash my board? See 
 How about a portable iGate for that SOTA location, campground, vacation or other temporary location you want to operate from? See [Mobile iGate](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/Mobile-iGate)
 
 # References
-Need a couple of articles or videos as an introduction to LoRa APRS iGates? Here are the best ones. See
+Need a couple of articles or videos as an introduction to LoRa APRS iGates? Here are the best ones. See [References](https://github.com/lora-aprs/LoRa_APRS_iGate/wiki/References)
 
 # Contributors
 There are many people that contributed to this project in many different forms. Our Telegram group is quite active. If have Telegram on your phone or PC, we would like to invite you to join our chat group on [LoRa-APRS on Telegram](https://t.me/Lora_APRS)
