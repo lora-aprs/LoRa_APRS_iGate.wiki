@@ -21,3 +21,5 @@ Benötigen Sie ein paar Artikel oder Videos als Einführung in LoRa APRS iGates?
 
 # Beitragende
 Es gibt viele Menschen, die in vielen verschiedenen Formen zu diesem Projekt beigetragen haben. Unsere Telegram-Gruppe ist sehr aktiv. Wenn Sie Telegram auf Ihrem Telefon oder PC haben, möchten wir Sie einladen, unserer Chat-Gruppe [LoRa-APRS auf Telegram](https://t.me/Lora_APRS) beizutreten.  Viele Chatgruppenmitglieder sprechen Deutsch.
+![qrcode](https://user-images.githubusercontent.com/3480859/201746394-0017de01-2f04-4c26-8686-b5ee055b9952.png)
+
