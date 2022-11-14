@@ -8,5 +8,5 @@
 [Tech Note 105 - ESP32 based TTGO T-Beam LoRa + GPS](https://www.youtube.com/watch?v=fK4YQROD9Ps)
 
 # Articles
-
+[LoRa APRS iGate Tracker Configuration Test](https://qrznow.com/lora-aprs-igate-tracker-configuration-test/)
 
