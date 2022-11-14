@@ -1,5 +1,5 @@
 Aqui estão alguns exemplos de antenas adequadas para um LoRa APRS iGate
-## antena onda GP 1/4
+## Atena Onda GP 1/4
 ![quarter wave groundplane](https://user-images.githubusercontent.com/3480859/188282065-b6b903b6-2a2b-4e05-afee-8db877762aaf.jpg)
 
 ## Antena Discone
