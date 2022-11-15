@@ -6,7 +6,7 @@ Defina o campo 'Callsign' para o seu indicativo (Callsign) oficial.
 
 *exemplo:*
 ```
-"callsign": "CT1ABC-19",
+"callsign": "CT1ABC-10",
 ```
 
 ## Wifi
