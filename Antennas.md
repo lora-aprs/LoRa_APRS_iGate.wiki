@@ -7,4 +7,3 @@ Here are some examples of antennas suitable for a LoRa APRS iGate
 
 ## Collinear Antenna
 ![image](https://user-images.githubusercontent.com/3480859/188282139-09333b1c-252c-47f8-b128-02118d72804f.png)
-

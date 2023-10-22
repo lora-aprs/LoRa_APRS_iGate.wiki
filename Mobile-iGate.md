@@ -46,4 +46,3 @@ Photo Courtesy Manuel Lausmann, DO3MLA
 
 The mobile iGate location does not track as quickly as a tracker, but it's fully able to update its location using the GPS.
 ![image](https://user-images.githubusercontent.com/3480859/188323583-7039a94e-ad22-45cf-a1c6-881490d2d53b.png)
-

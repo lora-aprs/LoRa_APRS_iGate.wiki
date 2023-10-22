@@ -9,4 +9,3 @@
 
 # Articles
 [LoRa APRS iGate Tracker Configuration Test](https://qrznow.com/lora-aprs-igate-tracker-configuration-test/)
-
